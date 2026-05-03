@@ -1,0 +1,7 @@
+*.keras
+*.pt
+*.h5
+__pycache__/
+*.pyc
+shared/*.json
+shared/*.jpg

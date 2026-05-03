@@ -1,0 +1,8 @@
+streamlit
+speechrecognition
+pyttsx3
+scikit-learn
+opencv-python
+ultralytics
+tensorflow
+numpy
